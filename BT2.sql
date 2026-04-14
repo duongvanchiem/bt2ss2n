@@ -1,0 +1,6 @@
+CREATE TABLE Customers (
+   customerID INT PRIMARY KEY,
+   full_name VARCHAR(100) NOT NULL,
+   Email VARCHAR(255) NOT NULL UNIQUE,
+   Age INT NOT NULL,
+);
